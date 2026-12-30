@@ -40,6 +40,17 @@ export const education = [
 
 export const experience = [
   {
+    company: "Wibbow Technologies",
+    role: "Software Development & AI Intern",
+    location: "On-site",
+    period: "July 2026 – Aug 2026",
+    points: [
+      "Helped build web applications with Next.js and Laravel, picking up tasks on both the frontend and the backend",
+      "Explored agentic AI and put it into practice, learning how modern AI features fit into everyday software",
+      "Worked through technical problems with the team across several software projects",
+    ],
+  },
+  {
     company: "Explorer Bees",
     role: "React Native Developer Intern",
     location: "Hybrid",
@@ -161,12 +172,26 @@ export const certifications = [
     file: "certificates/huawei-cloud.jpg",
   },
   {
+    title: "Huawei Cloud Developer Certification – HCCDA-AI",
+    issuer: "Huawei",
+    detail: "Developer Associate level certification in the AI track.",
+    period: "Valid until Dec 2029",
+    file: "certificates/huawei-hccda-ai.jpg",
+  },
+  {
     title: "Full Stack Web Developer Certification",
     issuer: "PNY Institute, Rawalpindi",
     detail:
       "6-month course covering the MERN stack plus Angular and jQuery — front end to back end.",
     period: "Jun 2024 – Dec 2024",
     file: "certificates/pny-fullstack.jpg",
+  },
+  {
+    title: "Software Development & AI Internship",
+    issuer: "Wibbow Technologies",
+    detail: "Internship completion certificate.",
+    period: "July 2026 – Aug 2026",
+    file: "certificates/wibbow-internship.jpg",
   },
   {
     title: "React Native Developer Internship",

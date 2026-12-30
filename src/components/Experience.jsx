@@ -10,7 +10,7 @@ export default function Experience() {
           <SectionHeading
             eyebrow="Experience"
             title="Where I've worked"
-            lead="Two internships where I shipped real, production-facing features."
+            lead="Three internships where I shipped real, production-facing features."
           />
         </Reveal>
 

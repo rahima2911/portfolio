@@ -89,7 +89,7 @@ export const intents = [
       "experience", "work experience", "internship", "internships", "where have you worked",
       "job history", "professional experience",
     ],
-    suggestions: ["Tell me about Explorer Bees", "Tell me about Alphinex Solutions"],
+    suggestions: ["Tell me about Wibbow Technologies", "Tell me about Explorer Bees", "Tell me about Alphinex Solutions"],
     answer: () =>
       experience
         .map(
@@ -98,6 +98,15 @@ export const intents = [
             e.points.map((p) => `  • ${p}`).join("\n")
         )
         .join("\n\n"),
+  },
+  {
+    id: "experience_wibbow",
+    patterns: ["wibbow", "wibbow technologies", "laravel", "agentic", "software development internship"],
+    suggestions: ["Tell me about Explorer Bees", "Tell me about Alphinex Solutions"],
+    answer: () => {
+      const e = experience.find((x) => x.company === "Wibbow Technologies");
+      return `${e.role} at ${e.company} — ${e.period} (${e.location})\n` + e.points.map((p) => `• ${p}`).join("\n");
+    },
   },
   {
     id: "experience_explorer_bees",
@@ -194,7 +203,7 @@ export const intents = [
     patterns: [
       "certifications", "certificates", "certificate", "certified", "navttc", "huawei",
       "hunarmand", "course completed", "pny institute", "see certificate", "view certificate",
-      "certificate proof",
+      "certificate proof", "ai certifications", "hccda",
     ],
     suggestions: ["Tell me about your AI/ML skills", "What's your education?"],
     answer: () =>
